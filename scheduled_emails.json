@@ -1,0 +1,23 @@
+[
+  {
+    "draft_id": "r-6754537325715415966",
+    "to": "sample@example.com",
+    "subject": "テストメールです",
+    "send_at": "2026-05-02 18:00",
+    "status": "sent"
+  },
+  {
+    "draft_id": "r547758216247291272",
+    "to": "sample@example.com",
+    "subject": "テストメールです",
+    "send_at": "2026-05-02 18:00",
+    "status": "sent"
+  },
+  {
+    "draft_id": "r3562960540532879512",
+    "to": "kashima@astraporta.jp",
+    "subject": "テストメールです",
+    "send_at": "2026-05-02 18:00",
+    "status": "sent"
+  }
+]
